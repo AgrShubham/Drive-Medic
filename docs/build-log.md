@@ -112,3 +112,10 @@ A chronological record of project setup, decisions, milestones, and verification
   3. **Full streaming BLAKE3 hash** in parallel with `rayon` for exact byte-for-byte confirmation.
 - Sorts duplicate groups oldest-first (`Original` vs `Copy`), skips system/`.git`/reparse points, and exposes a strictly read-only **Duplicate Finder** UI (`src/components/DuplicatesView.tsx`) with right-click Explorer integration.
 - Added `finds_exact_duplicates_and_ignores_unique_files` unit test.
+
+## 2026-12-31 — Production Release Build (`v0.1.0`)
+- Stopped dev server (`task-411`) and ran `npm run tauri build` cleanly (3m 47s, 0 errors, 0 warnings).
+- **Outputs:**
+  - `src-tauri/target/release/windows-drives-cleaner.exe`
+  - `src-tauri/target/release/bundle/msi/Drive Medic_0.1.0_x64_en-US.msi` (**3.05 MiB**)
+  - `src-tauri/target/release/bundle/nsis/Drive Medic_0.1.0_x64-setup.exe` (**2.07 MiB**)
